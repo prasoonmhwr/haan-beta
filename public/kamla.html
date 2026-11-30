@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>कमला जी - Haan Beta</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="kamla">
+  <main>
+    <p id="say" class="say" aria-live="polite">नमस्ते कमला जी। बोलने के लिए बड़ा बटन दबाइए।</p>
+    <button id="mic" class="mic" aria-label="बोलने के लिए दबाइए">🎤</button>
+    <div id="answer" class="answer" hidden>
+      <button id="yes" class="big yes">हाँ</button>
+      <button id="no" class="big no">नहीं</button>
+    </div>
+    <div id="badge" class="badge" hidden></div>
+  </main>
+
+  <details class="demo" id="demo">
+    <summary>Demo controls</summary>
+    <div class="panel">
+      <label><input type="checkbox" id="simNoise"> Simulate noise (next recording)</label>
+      <label><input type="checkbox" id="simOffline"> Simulate no network</label>
+      <div class="row">
+        <input type="text" id="typed" placeholder="Type what Kamla said" aria-label="Type what Kamla said">
+        <button id="typedGo">Send</button>
+      </div>
+      <small>Ready-made examples (same path as speech):</small>
+      <div id="tests" style="display:grid;gap:6px"></div>
+      <small id="cloud">Cloud speech: checking…</small>
+      <button id="reset">Reset demo data</button>
+    </div>
+  </details>
+
+  <nav class="bottom">
+    <a href="tel:+919999999999">बेटे को फ़ोन करो</a>
+    <a class="sos" href="tel:112">आपातकाल 112</a>
+  </nav>
+
+  <script src="/intent.js"></script>
+  <script src="/common.js"></script>
+  <script src="/kamla.js"></script>
+</body>
+</html>

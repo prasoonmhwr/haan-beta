@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Haan Beta: pitch deck</title>
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Noto Sans Devanagari", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; color: #14181f; }
+  .slide { width: 1280px; height: 720px; padding: 40px 64px 48px; page-break-after: always; position: relative; background: #fff; overflow: hidden; }
+  .slide:last-child { page-break-after: auto; }
+  .kicker { font-size: 18px; letter-spacing: .12em; text-transform: uppercase; color: #1d4ed8; font-weight: 700; margin: 0 0 10px; }
+  h1 { font-size: 58px; line-height: 1.1; margin: 0 0 18px; }
+  h2 { font-size: 36px; line-height: 1.15; margin: 0 0 18px; }
+  p, li { font-size: 22px; line-height: 1.35; margin-top: 0; }
+  ul { padding-left: 26px; margin: 0; } li { margin-bottom: 7px; }
+  .lead { font-size: 26px; color: #3a4252; }
+  .quote { font-size: 24px; background: #eef2ff; border-left: 8px solid #1d4ed8; padding: 12px 18px; border-radius: 8px; margin: 12px 0; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+  .box { background: #f4f6f9; border-radius: 14px; padding: 14px 20px; }
+  .box h3 { margin: 0 0 6px; font-size: 22px; }
+  .box p, .box li { font-size: 19px; }
+  table { border-collapse: collapse; width: 100%; font-size: 18px; }
+  th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid #dfe3ea; vertical-align: top; }
+  th { background: #f4f6f9; font-size: 14px; text-transform: uppercase; letter-spacing: .06em; color: #4b5565; }
+  .num { font-size: 60px; font-weight: 800; color: #1d4ed8; line-height: 1; }
+  .small { font-size: 15px; color: #4b5565; }
+  .foot { position: absolute; left: 64px; bottom: 16px; font-size: 14px; color: #6b7280; }
+  .bar { position: absolute; left: 0; top: 0; width: 100%; height: 10px; background: #1d4ed8; }
+</style>
+</head>
+<body>
+
+<section class="slide"><div class="bar"></div>
+  <p class="kicker">Scaler × Wispr Flow · India Runs on Voice · Round 2 · Theme: Everyday access for all</p>
+  <h1 style="margin-top:110px">Haan Beta</h1>
+  <p class="lead" style="font-size:40px;margin-top:0">Elders speak. Family says "haan".</p>
+  <p class="lead" style="max-width:900px;margin-top:40px">A voice-first way for an elder who cannot type to ask a family member to pay a bill, book a doctor or just check in. The family member approves with one tap, so nothing happens by mistake.</p>
+  <p class="foot">Working prototype · code on GitHub · runs with one command and no secret keys</p>
+</section>
+
+<section class="slide"><div class="bar"></div>
+  <p class="kicker">1 · Problem and solution</p>
+  <h2>The payment takes a minute. The back-and-forth takes the evening.</h2>
+  <div class="cols">
+    <div>
+      <p><b>Who has the problem.</b> Kamla Devi, 68, small town in North India. She cannot type on a phone, but she sends voice notes all day. Her son Rohan lives in another city.</p>
+      <div class="quote">"Beta, bijli ka bill bhar dena, last date shayad kal hai. Aur Thursday ko Dr. Sharma se milna hai."</div>
+      <p><b>Today.</b> The voice note sits unread. Rohan calls back to ask the amount, the consumer number, the time. Sometimes the due date passes.</p>
+    </div>
+    <div>
+      <p><b>How Haan Beta solves it.</b></p>
+      <ul>
+        <li>Kamla speaks in Hindi, Hinglish or mixed. No typing, no forms.</li>
+        <li>The product reads it back in Hindi and she says "haan" or "nahi".</li>
+        <li>Rohan gets an <b>action card</b>: what, for whom, how much, by when, plus her original audio.</li>
+        <li>One tap to approve. Kamla hears "Rohan ne bill bhar diya."</li>
+        <li><b>Fails safe:</b> unclear or noisy audio goes to Rohan as a voice message. New payees and amounts over ₹5,000 need a phone call first. Health worries become an urgent card. Nothing runs without a human tap.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="foot">Why voice: it is the one interface Kamla already uses well, and it needs no new screen to learn.</p>
+</section>
+
+<section class="slide"><div class="bar"></div>
+  <p class="kicker">2 · Who it is for, and how many</p>
+  <h2>Two people per household: the elder who speaks, the relative who approves</h2>
+  <div class="cols">
+    <div>
+      <div class="num">~150 million</div>
+      <p style="margin-top:6px">Indians aged 60 and above (about 10.5% of the population, per UNFPA's India Ageing Report 2023, rising toward 20% by 2050).</p>
+      <p class="small">Approximate. See sources on the last slide.</p>
+    </div>
+    <div class="box">
+      <h3>Our realistic first segment</h3>
+      <ul>
+        <li>Elders with a smartphone who already use voice notes</li>
+        <li>Who speak Hindi or Hinglish</li>
+        <li>And depend on a son, daughter or relative in another city</li>
+      </ul>
+      <p style="margin-top:12px"><b>Working assumption: about 1 in 10, roughly 15 million elders</b> and a similar number of family members. This is our assumption, not a measured number. The pilot replaces it with real data.</p>
+    </div>
+  </div>
+  <p style="margin-top:18px"><b>Users in the prototype.</b> Kamla (Hindi with a regional accent, mixes English words like bill, doctor, Thursday). Rohan (English and Hinglish, wants a clear summary and one-tap approval).</p>
+  <p class="foot">Next languages after Hindi and Hinglish: Marathi, Tamil, Bengali, Telugu, using the same flow.</p>
+</section>
+
+<section class="slide"><div class="bar"></div>
+  <p class="kicker">3 · What it depends on</p>
+  <h2>Every dependency has a fallback. The worst case is today's voice note.</h2>
+  <table>
+    <tr><th style="width:21%">Piece</th><th style="width:30%">What we use</th><th>If it gets costly or stops</th></tr>
+    <tr><td>Listening</td><td>The browser's built-in Hindi speech recognition (free). Optional Sarvam speech-to-text for 22 Indian languages.</td><td>Falls back to the other one, then to a typed box, then to forwarding Kamla's raw audio to Rohan untouched.</td></tr>
+    <tr><td>Understanding</td><td>Plain rules in our own code for bill, recharge, payment, appointment, health worry. No AI model call, so no per-request cost.</td><td>Nothing to switch off. A language model can be added later for wider coverage, with the rules as the safety net.</td></tr>
+    <tr><td>Speaking back</td><td>The browser's Hindi voice, plus the same words on screen.</td><td>On-screen text still works.</td></tr>
+    <tr><td>Hosting</td><td>One small Node server, packaged with Docker, no database yet.</td><td>Runs anywhere Docker runs.</td></tr>
+    <tr><td>Wispr Flow</td><td>Used by the team to build the product by voice.</td><td>Not a runtime dependency. Flow's developer API is closed to new partners, so we do not rely on it.</td></tr>
+  </table>
+  <p class="small" style="margin-top:14px">Known limit: browser recognition accuracy varies by accent and has not yet been tested on real elders' voices. That is our first test.</p>
+</section>
+
+<section class="slide"><div class="bar"></div>
+  <p class="kicker">4 · Launch plan</p>
+  <h2>Start with families we can reach, prove it, then let the family member bring in the elder</h2>
+  <div class="cols">
+    <div class="box">
+      <h3>Weeks 1 to 8: pilot with 200 elder and family pairs</h3>
+      <ul>
+        <li>First 30 pairs: our own families and friends' families</li>
+        <li>Then campus and young-professional communities whose parents live in another city: Bengaluru, Delhi NCR, Pune, Hyderabad</li>
+        <li>The family member signs up and shares a link. The elder installs nothing.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>How we know it works</h3>
+      <ul>
+        <li>Tasks finished without a follow-up call: target 80%</li>
+        <li>Median time from voice note to done: under 30 minutes</li>
+        <li>Elders still using it weekly after 4 weeks: at least 60%</li>
+        <li>Errors caught at the approval step (a safety signal)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="cols" style="margin-top:16px">
+    <div class="box">
+      <h3>Growth</h3>
+      <ul>
+        <li>The family member is the buyer and the evangelist: "add your parent" link</li>
+        <li>WhatsApp as the channel, so the elder uses an app she already has</li>
+        <li>Add languages as pilots prove demand</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Main risk, stated plainly</h3>
+      <p>Approval fatigue: a busy family member tapping Approve without reading the card. Mitigations: confidence flags, original audio beside the transcript, mandatory call-back for new payees and large amounts.</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide"><div class="bar"></div>
+  <p class="kicker">Notes</p>
+  <h2>What is built today, and sources</h2>
+  <div class="cols">
+    <div class="box">
+      <h3>Built and working in the prototype</h3>
+      <ul>
+        <li>Elder screen with one big mic and Hindi read-back</li>
+        <li>Rohan's inbox with live action cards and one-tap Approve, Edit, Call her</li>
+        <li>Handling for noise, silence, unclear audio, mixed Hindi and English, misheard requests, and no network</li>
+        <li>Risk rules for new payees and amounts over ₹5,000; urgent card for health worries</li>
+        <li>23 automated tests; starts with <code>docker compose up</code>, no keys</li>
+      </ul>
+      <p class="small">Not yet: real payments or bookings (mocked on purpose), WhatsApp channel, testing with real elders.</p>
+    </div>
+    <div class="box">
+      <h3>Sources</h3>
+      <ul style="font-size:17px">
+        <li>UNFPA and IIPS, India Ageing Report 2023 (60+ population share)</li>
+        <li>Sarvam AI speech-to-text, 22 Indian languages (sarvam.ai/apis/speech-to-text)</li>
+        <li>Wispr Flow API documentation (api-docs.wisprflow.ai): API by exclusive access only</li>
+        <li>IFPRI, "Generative AI-powered voice technology in agricultural advisory services: Lessons from India" (2026): open speech models showed 50% or higher error rates in field conditions; wrong answers can be harmful</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

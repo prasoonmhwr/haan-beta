@@ -1,0 +1,11 @@
+{
+  "name": "haan-beta",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Voice-first requests from an elder to a family member, approved with one tap.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}

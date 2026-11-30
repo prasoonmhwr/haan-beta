@@ -1,0 +1,10 @@
+services:
+  haan-beta:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      # Optional. The app starts and works without it (browser speech + typed demo box).
+      SARVAM_API_KEY: ${SARVAM_API_KEY:-}
+      SARVAM_MODEL: ${SARVAM_MODEL:-}
+    restart: unless-stopped
